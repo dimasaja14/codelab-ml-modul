@@ -1,0 +1,28 @@
+[project]
+name = "codelab-movie-recommender"
+version = "0.1.0"
+description = "Codelab Modul 6: rekomendasi film content-based dengan Streamlit"
+authors = [
+    {name = "Agus Susanto"},
+]
+dependencies = ["streamlit==1.37.0", "pandas>=2.3.3", "scikit-learn==1.6.1", "joblib>=1.6.0", "scipy>=1.15.3"]
+requires-python = ">=3.10"
+readme = "README.md"
+license = "MIT"
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+
+[tool.pdm]
+distribution = false
+
+[dependency-groups]
+dev = [
+    "pytest>=9.2.0",
+]
+
+[tool.pdm.scripts]
+start = "streamlit run src/app.py"
+tes = "pytest -q"
